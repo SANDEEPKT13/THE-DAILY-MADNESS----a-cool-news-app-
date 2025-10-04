@@ -1,0 +1,201 @@
+{
+    "status": "ok",
+    "totalResults": 15,
+    "articles": [
+        {
+            "source": {
+                "id": "rte",
+                "name": "RTE"
+            },
+            "author": "Gavin O'Callaghan",
+            "title": "Inquiry to assess spina bifida, scoliosis care at CHI",
+            "description": "The parents of Harvey Morrison have said there will be an inquiry into the care of spina bifida and scoliosis patients at Children's Health Ireland.",
+            "url": "https://www.rte.ie/news/2025/0929/1535941-spina-bifida-scoliosis/",
+            "urlToImage": "https://www.rte.ie/images/00230388-1600.jpg",
+            "publishedAt": "2025-09-29T17:52:48Z",
+            "content": "The parents of Harvey Morrison have said there will be an inquiry into the care of spina bifida and scoliosis patients at Children's Health Ireland.\r\nStephen Morrison and Gillian Sherratt met with Tá… [+883 chars]"
+        },
+        {
+            "source": {
+                "id": "al-jazeera-english",
+                "name": "Al Jazeera English"
+            },
+            "author": "Caolán Magee",
+            "title": "Gen Z protesters rally across Morocco demanding health, education reforms",
+            "description": "Police say nearly 200 people have been arrested as the north African nation is rocked by biggest protests in years.",
+            "url": "https://www.aljazeera.com/news/2025/9/29/gen-z-protesters-rally-across-morocco-demanding-health-education-reforms",
+            "urlToImage": "https://www.aljazeera.com/wp-content/uploads/2025/09/epa_68da9e874593-1759157895.jpg?resize=1920%2C1440",
+            "publishedAt": "2025-09-29T16:55:16Z",
+            "content": "Hundreds of young protesters have taken to the streets across Morocco in what has been described as some of the countrys largest antigovernment demonstrations in years, seeking better government serv… [+3065 chars]"
+        },
+        {
+            "source": {
+                "id": "medical-news-today",
+                "name": "Medical News Today"
+            },
+            "author": "Corrie Pelc",
+            "title": "99% of heart attack, stroke, heart failure cases linked to preventable risk factors",
+            "description": "More than 99% of people who experienced a heart attack, heart failure, or stroke had at least one of four major cardiovascular risk factors above healthy levels, a new study reports.",
+            "url": "https://www.medicalnewstoday.com/articles/heart-attack-stroke-heart-failure-linked-to-preventable-risk-factors",
+            "urlToImage": "https://media.post.rvohealth.io/wp-content/uploads/sites/3/2025/09/Lifestyle-heart-Stocksy_txp1e56107aV6B400_Medium_3956867-Facebook.jpg",
+            "publishedAt": "2025-09-29T16:30:00Z",
+            "content": "<ul><li>Cardiovascular diseases, such as heart failure, heart attack, and stroke, are the leading causes of death around the world.</li><li>Previous research shows there are a number of modifiable li… [+5669 chars]"
+        },
+        {
+            "source": {
+                "id": "the-hill",
+                "name": "The Hill"
+            },
+            "author": "Mike Lillis",
+            "title": "Jeffries warns of ‘five-alarm fire’ on shutdown, looming health care cuts",
+            "description": "House Minority Leader Hakeem Jeffries (D-N.Y.) warned Monday that Democrats won’t accept any Republican spending bill that makes life more expensive for working class people, pointing specifically to looming health care cuts as a “five-alarm fire” that must b…",
+            "url": "https://thehill.com/homenews/house/5527023-democrats-oppose-republican-spending/",
+            "urlToImage": "https://thehill.com/wp-content/uploads/sites/2/2025/09/jeffrieshakeem_092525gn10_w.jpg?w=1280",
+            "publishedAt": "2025-09-29T15:39:08Z",
+            "content": "House Minority Leader Hakeem Jeffries (D-N.Y.) warned Monday that Democrats wont accept any Republican spending bill that makes life more expensive for working class people, pointing specifically to … [+3977 chars]"
+        },
+        {
+            "source": {
+                "id": "new-york-magazine",
+                "name": "New York Magazine"
+            },
+            "author": "Devon Ivie",
+            "title": "Dolly Parton Postpones Shows Due to ‘Health Challenges’",
+            "description": "Get everyone together in a prayer circle for Dolly Parton. Due to ‘some health challenges,’ the legend is postponing her Las Vegas residency for nearly a year.",
+            "url": "https://www.vulture.com/article/dolly-parton-health-postpones-las-vegas.html",
+            "urlToImage": "https://pyxis.nymag.com/v1/imgs/add/546/28425b61694db9928615a3e4a2f8d095af-dolly-residency.1x.rsocial.w1200.jpg",
+            "publishedAt": "2025-09-29T15:15:43Z",
+            "content": "You know its serious when even Jolene is bringing over a bouquet of flowers. Dolly Parton has postponed her upcoming Las Vegas residency due to some health challenges that require immediate attention… [+1009 chars]"
+        },
+        {
+            "source": {
+                "id": "news24",
+                "name": "News24"
+            },
+            "author": "business",
+            "title": "‘Grave mistake’: Godongwana questions free care for undocumented migrants",
+            "description": "Finance Minister Enoch Godongwana questioned the affordability of providing free public healthcare to undocumented migrants and said state departments should be reformed to curb waste.",
+            "url": "https://www.news24.com/business/economy/grave-mistake-godongwana-questions-free-care-for-undocumented-migrants-20250929-0836",
+            "urlToImage": "https://news24cobalt.24.co.za/resources/029d-1e9ffcf328a6-dce5024d75f0-1000/format/inline/whatsapp_image_2025-07-23_at_11.42.45_20250724052230_20250902083844.jpeg",
+            "publishedAt": "2025-09-29T13:56:19",
+            "content": "Finance Minister Enoch Godongwana questioned the affordability of providing free public healthcare to undocumented migrants and said state departments should be reformed to curb waste.\r\nThe countrys … [+1461 chars]"
+        },
+        {
+            "source": {
+                "id": "the-washington-post",
+                "name": "The Washington Post"
+            },
+            "author": "Maggie Penman",
+            "title": "How to improve your health at any age, even after setbacks",
+            "description": "New research finds that declining well-being is not inevitable as we age. Older adults can regain health, even after setbacks.",
+            "url": "https://www.washingtonpost.com/lifestyle/2025/09/29/older-adults-regaining-well-being/",
+            "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/OCMS4CZFBBH2XKN7LIXKSYBUHY.JPG&w=1440",
+            "publishedAt": "2025-09-29T11:30:34Z",
+            "content": "When Florene Shuber was around 82 years old, she noticed that sometimes shed trip and fall.\r\nOne thing that old people dont realize when they fall, is they dont know theyre falling until theyre about… [+186 chars]"
+        },
+        {
+            "source": {
+                "id": "cnn",
+                "name": "CNN"
+            },
+            "author": "Martin Goillandeau",
+            "title": "Dolly Parton postpones Las Vegas concerts due to ‘health challenges’",
+            "description": "Dolly Parton won’t be lighting up the Las Vegas Strip this December after revealing to fans that “some health challenges” are forcing her to postpone her residency in the city.",
+            "url": "https://www.cnn.com/2025/09/29/entertainment/dolly-parton-las-vegas-postpones-health-hnk",
+            "urlToImage": "https://media.cnn.com/api/v1/images/stellar/prod/ap25148552807805.jpg?c=16x9&q=w_800,c_fill",
+            "publishedAt": "2025-09-29T09:40:23Z",
+            "content": "Dolly Parton wont be lighting up the Las Vegas Strip this December after revealing to fans that some health challenges are forcing her to postpone her residency in the city.\r\nThe 79-year-old country … [+1491 chars]"
+        },
+        {
+            "source": {
+                "id": "medical-news-today",
+                "name": "Medical News Today"
+            },
+            "author": "Robby Berman",
+            "title": "Coffee drinkers have a lower risk of liver diseases, evidence shows",
+            "description": "Thanks to its special compounds, coffee can support liver health in at least five different and significant ways, a new review assessing decades of evidence suggests.",
+            "url": "https://www.medicalnewstoday.com/articles/coffee-lower-risk-liver-diseases",
+            "urlToImage": "https://media.post.rvohealth.io/wp-content/uploads/sites/3/2025/09/Coffee-protects-Stocksy_txp86cfb6bbZHB400_Medium_6256707-Facebook.jpg",
+            "publishedAt": "2025-09-27T06:00:00Z",
+            "content": "<ul><li>Coffee can promote liver health, according to a new analysis of decades of existing data.</li><li>In addition to affirming proposed connections between coffee and a healthier liver, the new r… [+6051 chars]"
+        },
+        {
+            "source": {
+                "id": "medical-news-today",
+                "name": "Medical News Today"
+            },
+            "author": "Maria Cohut, Ph.D.",
+            "title": "Does the Mediterranean diet hold the key to longevity?",
+            "description": "In this episode of In Conversation, Dr. Tom Barber, professor of endocrinology and obesity expert, helps us explore the evidence linking a Mediterranean diet to a longer, healthier life.",
+            "url": "https://www.medicalnewstoday.com/articles/does-the-mediterranean-diet-hold-the-key-to-longevity",
+            "urlToImage": "https://media.post.rvohealth.io/wp-content/uploads/sites/3/2025/08/facebook-in_cnvo-med_diet-1200x628.jpg",
+            "publishedAt": "2025-08-07T11:56:00Z",
+            "content": "Can you eat your way to a longer, healthier life? And if so, what diet might best foster longevity? Over the past decade or so, a long string of studies has added to the evidence that a Mediterranean… [+2852 chars]"
+        },
+        {
+            "source": {
+                "id": "news24",
+                "name": "News24"
+            },
+            "author": null,
+            "title": "Fedhealth",
+            "description": "Get Ready for a Reboot",
+            "url": "https://partners.24.com/fedhealth-reboot/index.html",
+            "urlToImage": "https://partners.24.com/fedhealth-reboot/assets/Y2NZEDjQIX/reboot-lifestyle-image-2-social-cover.jpg",
+            "publishedAt": "2025-08-02T10:14:58",
+            "content": "Get Ready for a Reboot"
+        },
+        {
+            "source": {
+                "id": "news24",
+                "name": "News24"
+            },
+            "author": "Sponsored Content",
+            "title": "How to be financially healthier and get rewarded for it",
+            "description": "Vitality Money, Discovery Bank’s behaviour-change programme, gives you real insight into how you spend, how to save more and how to manage your money well – and you get rewarded for your improved money habits.",
+            "url": "https://www.news24.com/brandstory/partner-content/how-to-be-financially-healthier-and-rewarded-with-vitality-money-20250704-0814",
+            "urlToImage": "https://news24cobalt.24.co.za/resources/029b-1e27dd892804-784fdea61559-1000/format/largeThumb/discovery_resized.jpeg",
+            "publishedAt": "2025-08-01T09:50:47",
+            "content": "We all have money habits that wed rather not look at too closely. But avoiding them doesnt make the stress go away; it just keeps you stuck in the same cycle. What if there was a simple way to unders… [+5567 chars]"
+        },
+        {
+            "source": {
+                "id": "recode",
+                "name": "Recode"
+            },
+            "author": "Celia Ford",
+            "title": "Phones and mental health: What if an app can tell you if you’re depressed?",
+            "description": "Emerging apps like MoodCapture use AI to guess when you’ll be sad. Can they also help you feel better?",
+            "url": "https://www.vox.com/future-perfect/24150430/depression-detection-technology-ai-tests-apps-mental-health",
+            "urlToImage": "https://cdn.vox-cdn.com/thumbor/sKqyLa2kPkjuiUjAhCZcLqm3CvQ=/0x0:4590x2403/fit-in/1200x630/cdn.vox-cdn.com/uploads/chorus_asset/file/25435888/681977094.jpg",
+            "publishedAt": "2024-05-07T11:30:00Z",
+            "content": "If you have a sore throat, you can get tested for a host of things Covid, RSV, strep, the flu and receive a pretty accurate diagnosis (and maybe even treatment). Even when youre not sick, vital signs… [+15415 chars]"
+        },
+        {
+            "source": {
+                "id": "the-irish-times",
+                "name": "The Irish Times"
+            },
+            "author": "Jennifer Bray",
+            "title": "Abortion rules should be relaxed, review to recommend",
+            "description": "Minister for Health Stephen Donnelly considering report by barrister Marie O’Shea which examined operation of the existing law",
+            "url": "https://www.irishtimes.com/ireland/social-affairs/2023/03/29/review-calls-for-abortion-law-to-be-relaxed/",
+            "urlToImage": "https://www.irishtimes.com/resizer/DycgF-s39PfaIVo4cOhhhNhDjqM=/1200x630/filters:format(jpg):quality(70):focal(1109x649:1119x659)/cloudfront-eu-central-1.images.arcpublishing.com/irishtimes/YVVSZCLNN6CW4NWJKGEPUSEAPE.jpg",
+            "publishedAt": "2023-03-29T04:15:00Z",
+            "content": "A new review of the States abortion law is set to recommend a loosening of existing rules which could involve the removal of the three-day wait to access medication.\r\nMinister for Health Stephen Donn… [+2934 chars]"
+        },
+        {
+            "source": {
+                "id": "the-globe-and-mail",
+                "name": "The Globe And Mail"
+            },
+            "author": "Wency Leung",
+            "title": "‘COVID hasn’t gone away’: Five things health experts say we must do to end the pandemic",
+            "description": "Boosting health care capacity, encouraging third doses and better understanding long COVID are among the issues health experts say need to be addressed",
+            "url": "https://www.theglobeandmail.com/canada/article-covid-19-pandemic-not-over/",
+            "urlToImage": "https://www.theglobeandmail.com/resizer/nYUYq7AN4xv1_6tgavE1CKi6OvQ=/1200x800/filters:quality(80)/cloudfront-us-east-1.images.arcpublishing.com/tgam/OSOQKLUMCZEDDPFOKUWLUFOLFY.png",
+            "publishedAt": "2022-06-15T17:00:00Z",
+            "content": "Restaurants are open. Festivals are back. Masks, for the most part, are optional. And starting Monday, June 20, proof of vaccination will no longer be required of Canadian air and train passengers.\r\n… [+7848 chars]"
+        }
+    ]
+}
