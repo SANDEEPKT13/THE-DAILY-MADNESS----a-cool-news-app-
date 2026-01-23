@@ -4,9 +4,13 @@ Daily Madness is a modern **React-based news web application** that displays rea
 
 ---
 
-## 🔗 Live Demo
+##  Demo
 
-- 🌐 **Live Website**: 
+<img width="1882" height="860" alt="image" src="https://github.com/user-attachments/assets/cd54e3d3-f25a-4801-a510-245ca2c2817b" />
+
+<img width="1892" height="849" alt="image" src="https://github.com/user-attachments/assets/12259ea5-486e-44c4-a779-0bee3ca2043c" />
+
+ 
 
 ---
 
